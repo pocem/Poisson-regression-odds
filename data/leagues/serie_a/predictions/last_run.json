@@ -1,9 +1,9 @@
 {
-  "run_timestamp": "2026-11-28T14:38:15+00:00",
+  "run_timestamp": "2026-11-29T14:38:31+00:00",
   "status": "not_ready",
   "message": "Waiting for the data sources to catch up with the latest results.",
   "problems": [
-    "football-data.co.uk is missing 1 played match(es): Venezia v Bologna (round 13)",
+    "football-data.co.uk is missing 4 played match(es): Venezia v Bologna (round 13), Frosinone v Parma (round 13), Torino v Lazio (round 13), Inter v Genoa (round 13)",
     "Understat has no xG yet for 27 played match(es): Como v Venezia (2026-11-01), Frosinone v Torino (2026-11-01), Lazio v Cagliari (2026-11-01), Lecce v Genoa (2026-11-01), Juventus v Napoli (2026-11-01), Sassuolo v Fiorentina (2026-11-02), Atalanta v Parma (2026-11-02), Venezia v Udinese (2026-11-06), Cagliari v Frosinone (2026-11-07), Torino v Lecce (2026-11-07), Parma v Bologna (2026-11-07), Roma v Sassuolo (2026-11-07), Napoli v Lazio (2026-11-08), Genoa v Milan (2026-11-08), Monza v Atalanta (2026-11-08), Inter v Como (2026-11-08), Fiorentina v Juventus (2026-11-08), Como v Cagliari (2026-11-21), Lazio v Lecce (2026-11-21), Parma v Roma (2026-11-21), Napoli v Torino (2026-11-21), Juventus v Venezia (2026-11-22), Bologna v Udinese (2026-11-22), Sassuolo v Genoa (2026-11-22), Milan v Frosinone (2026-11-22), Atalanta v Inter (2026-11-22), Monza v Fiorentina (2026-11-23)"
   ]
 }
