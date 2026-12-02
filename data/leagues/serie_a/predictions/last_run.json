@@ -1,10 +1,10 @@
 {
-  "run_timestamp": "2026-11-30T17:32:40+00:00",
+  "run_timestamp": "2026-12-02T00:33:00+00:00",
   "status": "predicted",
-  "message": "Predicted 1 fixture(s) for round 13. Understat is unavailable and has no xG for matches since 1 Nov, so the predictions leave it out until it catches up.",
-  "round": 13,
+  "message": "Predicted 10 fixture(s) for round 14. Understat is unavailable and has no xG for matches since 1 Nov, so the predictions leave it out until it catches up.",
+  "round": 14,
   "forced": true,
   "problems": [
-    "Understat has no xG yet for 35 played match(es): Como v Venezia (2026-11-01), Frosinone v Torino (2026-11-01), Lazio v Cagliari (2026-11-01), Lecce v Genoa (2026-11-01), Juventus v Napoli (2026-11-01), Sassuolo v Fiorentina (2026-11-02), Atalanta v Parma (2026-11-02), Venezia v Udinese (2026-11-06), Cagliari v Frosinone (2026-11-07), Torino v Lecce (2026-11-07), Parma v Bologna (2026-11-07), Roma v Sassuolo (2026-11-07), Napoli v Lazio (2026-11-08), Genoa v Milan (2026-11-08), Monza v Atalanta (2026-11-08), Inter v Como (2026-11-08), Fiorentina v Juventus (2026-11-08), Como v Cagliari (2026-11-21), Lazio v Lecce (2026-11-21), Parma v Roma (2026-11-21), Napoli v Torino (2026-11-21), Juventus v Venezia (2026-11-22), Bologna v Udinese (2026-11-22), Sassuolo v Genoa (2026-11-22), Milan v Frosinone (2026-11-22), Atalanta v Inter (2026-11-22), Monza v Fiorentina (2026-11-23), Venezia v Bologna (2026-11-27), Frosinone v Parma (2026-11-28), Torino v Lazio (2026-11-28), Inter v Genoa (2026-11-28), Udinese v Fiorentina (2026-11-29), Sassuolo v Napoli (2026-11-29), Roma v Monza (2026-11-29), Como v Juventus (2026-11-29)"
+    "Understat has no xG yet for 37 played match(es): Como v Venezia (2026-11-01), Frosinone v Torino (2026-11-01), Lazio v Cagliari (2026-11-01), Lecce v Genoa (2026-11-01), Juventus v Napoli (2026-11-01), Sassuolo v Fiorentina (2026-11-02), Atalanta v Parma (2026-11-02), Venezia v Udinese (2026-11-06), Cagliari v Frosinone (2026-11-07), Torino v Lecce (2026-11-07), Parma v Bologna (2026-11-07), Roma v Sassuolo (2026-11-07), Napoli v Lazio (2026-11-08), Genoa v Milan (2026-11-08), Monza v Atalanta (2026-11-08), Inter v Como (2026-11-08), Fiorentina v Juventus (2026-11-08), Como v Cagliari (2026-11-21), Lazio v Lecce (2026-11-21), Parma v Roma (2026-11-21), Napoli v Torino (2026-11-21), Juventus v Venezia (2026-11-22), Bologna v Udinese (2026-11-22), Sassuolo v Genoa (2026-11-22), Milan v Frosinone (2026-11-22), Atalanta v Inter (2026-11-22), Monza v Fiorentina (2026-11-23), Venezia v Bologna (2026-11-27), Frosinone v Parma (2026-11-28), Torino v Lazio (2026-11-28), Inter v Genoa (2026-11-28), Udinese v Fiorentina (2026-11-29), Sassuolo v Napoli (2026-11-29), Roma v Monza (2026-11-29), Como v Juventus (2026-11-29), Lecce v Atalanta (2026-11-30), Cagliari v Milan (2026-11-30)"
   ]
 }
