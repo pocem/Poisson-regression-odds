@@ -1,6 +1,9 @@
 {
-  "run_timestamp": "2026-12-05T00:45:40+00:00",
-  "status": "unchanged",
-  "message": "Round 12 already predicted from the latest data. Understat is unavailable and has no xG for matches since 1 Nov, so the predictions leave it out until it catches up.",
-  "round": 12
+  "run_timestamp": "2026-12-05T14:46:55+00:00",
+  "status": "not_ready",
+  "message": "Waiting for the data sources to catch up with the latest results.",
+  "problems": [
+    "football-data.co.uk is missing 1 played match(es): Bayern Munich v Paderborn (round 12)",
+    "Understat has no xG yet for 29 played match(es): Union Berlin v FC Koln (2026-11-01), Ein Frankfurt v Hamburg (2026-11-01), Hamburg v M'gladbach (2026-11-06), Dortmund v Elversberg (2026-11-07), Mainz v Bayern Munich (2026-11-07), Paderborn v Ein Frankfurt (2026-11-07), RB Leipzig v Augsburg (2026-11-07), Stuttgart v Werder Bremen (2026-11-07), FC Koln v Leverkusen (2026-11-08), Freiburg v Union Berlin (2026-11-08), Hoffenheim v Schalke 04 (2026-11-08), Bayern Munich v FC Koln (2026-11-20), Ein Frankfurt v Hoffenheim (2026-11-21), Elversberg v Freiburg (2026-11-21), Leverkusen v Paderborn (2026-11-21), M'gladbach v Dortmund (2026-11-21), Union Berlin v RB Leipzig (2026-11-21), Schalke 04 v Stuttgart (2026-11-21), Augsburg v Mainz (2026-11-22), Werder Bremen v Hamburg (2026-11-22), Werder Bremen v M'gladbach (2026-11-27), FC Koln v Elversberg (2026-11-28), Hamburg v Bayern Munich (2026-11-28), Mainz v Union Berlin (2026-11-28), Paderborn v Schalke 04 (2026-11-28), Stuttgart v Ein Frankfurt (2026-11-28), Freiburg v RB Leipzig (2026-11-29), Hoffenheim v Augsburg (2026-11-29), Dortmund v Leverkusen (2026-11-29)"
+  ]
 }
