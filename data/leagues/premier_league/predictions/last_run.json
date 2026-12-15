@@ -1,8 +1,6 @@
 {
-  "run_timestamp": "2026-11-06T16:27:14+00:00",
-  "status": "not_ready",
-  "message": "Waiting for the data sources to catch up with the latest results.",
-  "problems": [
-    "Understat has no xG yet for 2 played match(es): Liverpool v Arsenal (2026-11-01), Newcastle v Everton (2026-11-02)"
-  ]
+  "run_timestamp": "2026-12-05T14:46:51+00:00",
+  "status": "unchanged",
+  "message": "Round 14 already predicted from the latest data. Understat is unavailable and has no xG for matches since 1 Nov, so the predictions leave it out until it catches up.",
+  "round": 14
 }
