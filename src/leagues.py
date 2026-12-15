@@ -273,6 +273,7 @@ LIGUE_1 = League(
         "AS Saint-Étienne": "St Etienne",
         "Angers SCO": "Angers",
         "Clermont Foot 63": "Clermont",
+        "ESTAC Troyes": "Troyes",
         "Estac Troyes": "Troyes",
         "FC Lorient": "Lorient",
         "FC Metz": "Metz",
