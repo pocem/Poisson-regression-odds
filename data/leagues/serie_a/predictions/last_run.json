@@ -1,10 +1,6 @@
 {
-  "run_timestamp": "2026-12-15T17:14:46+00:00",
-  "status": "predicted",
-  "message": "Predicted 10 fixture(s) for round 16. Understat is unavailable and has no xG for matches since 1 Nov, so the predictions leave it out until it catches up.",
-  "round": 16,
-  "forced": true,
-  "problems": [
-    "Understat has no xG yet for 57 played match(es): Como v Venezia (2026-11-01), Frosinone v Torino (2026-11-01), Lazio v Cagliari (2026-11-01), Lecce v Genoa (2026-11-01), Juventus v Napoli (2026-11-01), Sassuolo v Fiorentina (2026-11-02), Atalanta v Parma (2026-11-02), Venezia v Udinese (2026-11-06), Cagliari v Frosinone (2026-11-07), Torino v Lecce (2026-11-07), Parma v Bologna (2026-11-07), Roma v Sassuolo (2026-11-07), Napoli v Lazio (2026-11-08), Genoa v Milan (2026-11-08), Monza v Atalanta (2026-11-08), Inter v Como (2026-11-08), Fiorentina v Juventus (2026-11-08), Como v Cagliari (2026-11-21), Lazio v Lecce (2026-11-21), Parma v Roma (2026-11-21), Napoli v Torino (2026-11-21), Juventus v Venezia (2026-11-22), Bologna v Udinese (2026-11-22), Sassuolo v Genoa (2026-11-22), Milan v Frosinone (2026-11-22), Atalanta v Inter (2026-11-22), Monza v Fiorentina (2026-11-23), Venezia v Bologna (2026-11-27), Frosinone v Parma (2026-11-28), Torino v Lazio (2026-11-28), Inter v Genoa (2026-11-28), Udinese v Fiorentina (2026-11-29), Sassuolo v Napoli (2026-11-29), Roma v Monza (2026-11-29), Como v Juventus (2026-11-29), Lecce v Atalanta (2026-11-30), Cagliari v Milan (2026-11-30), Bologna v Roma (2026-12-04), Monza v Como (2026-12-05), Frosinone v Inter (2026-12-05), Napoli v Lecce (2026-12-05), Genoa v Torino (2026-12-06), Lazio v Atalanta (2026-12-06), Juventus v Udinese (2026-12-06), Milan v Parma (2026-12-06), Venezia v Sassuolo (2026-12-07), Fiorentina v Cagliari (2026-12-07), Udinese v Frosinone (2026-12-11), Cagliari v Venezia (2026-12-12), Lecce v Sassuolo (2026-12-12), Como v Bologna (2026-12-12), Lazio v Roma (2026-12-13), Inter v Torino (2026-12-13), Parma v Fiorentina (2026-12-13), Napoli v Milan (2026-12-13), Atalanta v Genoa (2026-12-14), Juventus v Monza (2026-12-14)"
-  ]
+  "run_timestamp": "2026-12-16T01:39:42+00:00",
+  "status": "unchanged",
+  "message": "Round 16 already predicted from the latest data. Understat is unavailable and has no xG for matches since 1 Nov, so the predictions leave it out until it catches up.",
+  "round": 16
 }

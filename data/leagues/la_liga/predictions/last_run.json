@@ -1,10 +1,6 @@
 {
-  "run_timestamp": "2026-12-15T17:14:41+00:00",
-  "status": "predicted",
-  "message": "Predicted 10 fixture(s) for round 17. Understat is unavailable and has no xG for matches since 10 Oct, so the predictions leave it out until it catches up.",
-  "round": 17,
-  "forced": true,
-  "problems": [
-    "Understat has no xG yet for 58 played match(es): Vallecano v Ath Bilbao (2026-10-10), Getafe v Sevilla (2026-11-01), Santander v Real Madrid (2026-11-01), Elche v Valencia (2026-11-01), Ath Bilbao v Sociedad (2026-11-01), La Coruna v Osasuna (2026-11-02), Sevilla v Alaves (2026-11-06), Malaga v Santander (2026-11-07), Espanol v La Coruna (2026-11-07), Osasuna v Ath Bilbao (2026-11-07), Valencia v Real Madrid (2026-11-07), Elche v Betis (2026-11-08), Sociedad v Vallecano (2026-11-08), Celta v Levante (2026-11-08), Villarreal v Getafe (2026-11-08), Ath Madrid v Barcelona (2026-11-08), Ath Bilbao v Espanol (2026-11-20), Alaves v La Coruna (2026-11-21), Vallecano v Valencia (2026-11-21), Sevilla v Betis (2026-11-21), Real Madrid v Celta (2026-11-21), Barcelona v Villarreal (2026-11-22), Santander v Sociedad (2026-11-22), Osasuna v Malaga (2026-11-22), Getafe v Ath Madrid (2026-11-22), Levante v Elche (2026-11-23), Levante v Santander (2026-11-27), Betis v Vallecano (2026-11-28), Malaga v Ath Bilbao (2026-11-28), Elche v Ath Madrid (2026-11-28), Real Madrid v Alaves (2026-11-28), Valencia v Osasuna (2026-11-29), La Coruna v Barcelona (2026-11-29), Celta v Villarreal (2026-11-29), Sociedad v Sevilla (2026-11-29), Espanol v Getafe (2026-11-30), Sociedad v Real Madrid (2026-12-02), Barcelona v Ath Madrid (2026-12-02), Alaves v Espanol (2026-12-04), Santander v La Coruna (2026-12-05), Vallecano v Levante (2026-12-05), Villarreal v Sociedad (2026-12-05), Barcelona v Celta (2026-12-05), Osasuna v Elche (2026-12-06), Ath Bilbao v Real Madrid (2026-12-06), Getafe v Valencia (2026-12-06), Ath Madrid v Betis (2026-12-06), Sevilla v Malaga (2026-12-07), Elche v Sevilla (2026-12-11), Levante v Alaves (2026-12-12), Villarreal v Vallecano (2026-12-12), Malaga v Barcelona (2026-12-12), Betis v Santander (2026-12-12), Ath Madrid v Valencia (2026-12-13), La Coruna v Ath Bilbao (2026-12-13), Sociedad v Getafe (2026-12-13), Real Madrid v Osasuna (2026-12-13), Espanol v Celta (2026-12-14)"
-  ]
+  "run_timestamp": "2026-12-16T01:39:39+00:00",
+  "status": "unchanged",
+  "message": "Round 17 already predicted from the latest data. Understat is unavailable and has no xG for matches since 10 Oct, so the predictions leave it out until it catches up.",
+  "round": 17
 }
